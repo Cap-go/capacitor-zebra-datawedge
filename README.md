@@ -72,6 +72,19 @@ The complete documentation is published here: https://capgo.app/docs/plugins/zeb
 
 > This plugin is Android-only in practice because Zebra DataWedge itself runs on Zebra Android devices.
 
+## Migrating from v8 to v9
+
+v9 of `@capgo/capacitor-zebra-datawedge` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-zebra-datawedge@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
+
 ## Install
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
