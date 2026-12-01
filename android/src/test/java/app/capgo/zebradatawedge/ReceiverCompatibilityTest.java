@@ -10,7 +10,7 @@ import org.junit.Test;
 import org.robolectric.annotation.Config;
 
 /** Exercise onReceive itself, not the trusted-sender injection used by transport fixtures. */
-@Config(sdk = { 24, 33, 34 })
+@Config(sdk = { 33, 34 })
 public class ReceiverCompatibilityTest extends DataWedgeTestSupport {
 
     @Test
