@@ -3,6 +3,7 @@ import Foundation
 
 @objc(ZebraDataWedgePlugin)
 public class ZebraDataWedgePlugin: CAPPlugin, CAPBridgedPlugin {
+    private let pluginVersion: String = "9.0.0"
     public let identifier = "ZebraDataWedgePlugin"
     public let jsName = "ZebraDataWedge"
     public let pluginMethods: [CAPPluginMethod] = [
@@ -107,6 +108,6 @@ public class ZebraDataWedgePlugin: CAPPlugin, CAPBridgedPlugin {
     @objc public func switchToProfile(_ call: CAPPluginCall) { rejectUnavailable(call) }
 
     @objc public func getPluginVersion(_ call: CAPPluginCall) {
-        call.resolve(["version": "ios"])
+        call.resolve(["version": self.pluginVersion])
     }
 }
