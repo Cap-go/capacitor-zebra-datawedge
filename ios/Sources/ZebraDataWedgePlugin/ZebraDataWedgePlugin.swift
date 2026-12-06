@@ -3,7 +3,7 @@ import Foundation
 
 @objc(ZebraDataWedgePlugin)
 public class ZebraDataWedgePlugin: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.0"
+    private let pluginVersion: String = "9.0.1"
     public let identifier = "ZebraDataWedgePlugin"
     public let jsName = "ZebraDataWedge"
     public let pluginMethods: [CAPPluginMethod] = [

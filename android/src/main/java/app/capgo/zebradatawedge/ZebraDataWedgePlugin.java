@@ -32,7 +32,7 @@ import org.json.JSONObject;
 @CapacitorPlugin(name = "ZebraDataWedge")
 public class ZebraDataWedgePlugin extends Plugin {
 
-    private final String pluginVersion = "9.0.0";
+    private final String pluginVersion = "9.0.1";
     private static final long REQUEST_TIMEOUT_MS = 8000L;
     private static final long SCAN_TIMEOUT_MS = 15000L;
 
