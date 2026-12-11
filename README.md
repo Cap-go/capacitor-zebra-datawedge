@@ -196,8 +196,6 @@ Use opt-in `beginScanSession()`, `triggerScanSession()`, `renewScanSession()`, a
 
 Use opt-in `setConfig({ completeResult: true, ... })` to require DataWedge success for every requested plugin rather than only its last result. Check native support with the read-only `getConfigurationCapabilities()` API when serving JS to older binaries. Existing calls retain their LAST_RESULT default. Validation does not roll back device configuration or establish scanner readiness; configure input disabled before a separate activation. See [complete configuration results](docs/complete-configuration-results.md).
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -207,6 +205,8 @@ Use opt-in `setConfig({ completeResult: true, ... })` to require DataWedge succe
 - [`@capgo/capacitor-barcode-scanner`](https://github.com/Cap-go/capacitor-barcode-scanner) ([docs](https://capgo.app/docs/plugins/barcode-scanner/)) — Use `capacitor-barcode-scanner` for camera-based scanning on consumer phones, or `capacitor-zebra-datawedge` for built-in hardware laser/imager & RFID scanners on Zebra Android devices.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
