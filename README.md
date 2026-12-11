@@ -198,6 +198,16 @@ Use opt-in `setConfig({ completeResult: true, ... })` to require DataWedge succe
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/camera-preview`](https://github.com/Cap-go/capacitor-camera-preview) ([docs](https://capgo.app/docs/plugins/camera-preview/)) — Hardware laser/imager barcode & RFID scanning via Zebra DataWedge on Zebra Android devices. Use instead of camera-based `capacitor-barcode-scanner` on rugged Zebra enterprise handhelds.
+- [`@capgo/capacitor-barcode-scanner`](https://github.com/Cap-go/capacitor-barcode-scanner) ([docs](https://capgo.app/docs/plugins/barcode-scanner/)) — Use `capacitor-barcode-scanner` for camera-based scanning on consumer phones, or `capacitor-zebra-datawedge` for built-in hardware laser/imager & RFID scanners on Zebra Android devices.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 - [`getScanSessionCapabilities()`](#getscansessioncapabilities)
