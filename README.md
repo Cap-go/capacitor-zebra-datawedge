@@ -197,6 +197,7 @@ Use opt-in `beginScanSession()`, `triggerScanSession()`, `renewScanSession()`, a
 Use opt-in `setConfig({ completeResult: true, ... })` to require DataWedge success for every requested plugin rather than only its last result. Check native support with the read-only `getConfigurationCapabilities()` API when serving JS to older binaries. Existing calls retain their LAST_RESULT default. Validation does not roll back device configuration or establish scanner readiness; configure input disabled before a separate activation. See [complete configuration results](docs/complete-configuration-results.md).
 
 <!-- capgo-related-plugins:start -->
+
 ## Related Capgo Plugins
 
 ### Related & complementary Capgo plugins
